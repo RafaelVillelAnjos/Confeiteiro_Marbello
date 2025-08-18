@@ -1,0 +1,42 @@
+html, .Home{
+  background-color: #FFF4E0;
+}
+
+.logo img{
+  width: 100%;
+  height: 60px;
+  transition: 0.2s;
+}
+
+.logo img:hover{
+  transform: scale(0.9, 0.9);
+}
+
+header{
+  background-color: #FFAF03;
+}
+
+.menu{
+	padding: 0 20px !important;
+}
+
+.menu:first-child {
+	border-left: none !important;
+}
+
+.menu a{
+  font-family: 'Agbalumo', sans-serif;
+  color: black;
+  text-decoration: none;
+  font-size: 130%;
+  transition: 0.2s;
+}
+
+.menu a:hover{
+  color: #ED4820;
+}
+
+/* .ms-auto{
+  margin-right: auto;
+  margin-top: 0%;
+} */
