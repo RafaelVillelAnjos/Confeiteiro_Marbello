@@ -1,3 +1,4 @@
+/* Cabeçalho */
 html, .Home{
   background-color: #FFF4E0;
 }
@@ -10,6 +11,10 @@ html, .Home{
 
 .logo img:hover{
   transform: scale(0.9, 0.9);
+}
+
+.logo img:active{
+  transform: scale(1, 1);
 }
 
 header{
@@ -29,14 +34,91 @@ header{
   color: black;
   text-decoration: none;
   font-size: 130%;
-  transition: 0.2s;
+  transition: 0.3s;
 }
 
 .menu a:hover{
   color: #ED4820;
 }
 
-/* .ms-auto{
-  margin-right: auto;
-  margin-top: 0%;
-} */
+
+/* Rodapé */
+.Rodape{
+  background-image: url('../src/Imagens/Fundo-Rodape.png');
+  text-align: center;
+  padding: 10px;
+  padding-bottom: 0px;
+}
+
+.Rodape h2{
+  color: #fff;
+  font-family: 'Agbalumo',sans-serif;
+  letter-spacing: 0.5px;
+  text-decoration: underline 3px #fff;
+}
+
+.instagram, .facebook{
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  margin-left: 20px;
+  margin-right: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 7px;
+}
+
+.instagram:hover, .facebook:hover{
+  transform: scale(0.92, 0.92);
+}
+
+.instagram:active, .facebook:active{
+  transform: scale(1, 1)
+}
+
+.Rodape button{
+  border: none;
+  background-color: #2F9F29;
+  font-family: 'Agbalumo', sans-serif;
+  color: #fff;
+  width: 250px;
+  height: 40px;
+  font-size: 1.5em;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  padding-bottom: 5px;
+}
+
+.Rodape button:hover{
+  transform: scale(0.92, 0.92);
+  background-color: #23771f;
+  color: #d3d3d3;
+} 
+
+.Rodape button:active{
+  transform: scale(1, 1);
+}
+
+.Rodape button svg{
+  width: 25px;
+  height: 25px;
+  vertical-align: -3px;
+  margin-right: 4px;
+}
+
+.Rodape p{
+  color: #fff;
+  font-size: 1.3em;
+  line-height: 25px;
+}
+
+.Direitos{
+  background-color: #d9d9d9;
+  text-align: center;
+  padding: 2px;
+}
+

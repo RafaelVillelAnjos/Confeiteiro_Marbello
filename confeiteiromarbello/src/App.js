@@ -10,10 +10,6 @@ import NavbarMenu from './Componentes/NavBarMenu';
 function App() {
   return (
     <Router>
-      <header>
-        <NavbarMenu />
-      </header>
-
       <main>
         <Routes>
           <Route path='/' element={<Home />} />
