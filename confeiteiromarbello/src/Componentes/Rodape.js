@@ -1,11 +1,14 @@
 import React from "react";
+import Direitos from '../Componentes/Direitos';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 
 
+
 const Rodape = () => {
     return(
+        <div>
         <Container className="Rodape" fluid>
             <Row>
                 <Col>
@@ -41,6 +44,12 @@ const Rodape = () => {
                 </Col>
             </Row>
         </Container>
+
+        <Container className="Direitos" fluid>
+            <Direitos />
+        </Container>
+        </div>
+
 
         
     );
