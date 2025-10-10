@@ -47,6 +47,10 @@ header{
 
 /* Página Home */
 /* Apresentação */
+.Aprentacao{
+  margin-bottom: 30px;
+}
+
 .imgUrso{
   width: fit-content;
   height: fit-content;
@@ -68,7 +72,6 @@ header{
 }
 
 .textoApresentacao h1{
-  /* margin-top: 30%;  */
   font-family: 'Agbalumo',sans-serif;
   color: #FFAF03;
   text-decoration: underline 3px;
@@ -79,6 +82,64 @@ header{
 .textoApresentacao p{
   font-family: 'poppins', sans-serif;
   font-size: 1.2em;
+  margin-top: 10px;
+}
+
+/* Imagens e botão */
+.ImagensHome{
+  margin-top: 50px;
+  text-align: center;
+  margin-bottom: 30px;
+} 
+
+.linhaImg1, .linhaImg2{
+  display: flex;
+  text-align: center;
+  margin: auto;
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+
+.linhaImg1 img, .linhaImg2 img{
+  width: 370px;
+  height: 100%;
+  transition: 0.3s;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+.linhaImg1 img:hover, .linhaImg2 img:hover{
+  transform: scale(1.05, 1.05);
+}
+
+.btnMenu{
+  width: 100%;
+  align-items: center;
+}
+
+.btnMenu button{
+  width: 240px;
+  height: 40px;
+  background-color: #FFAF03;
+  border: none;
+  font-family: 'Agbalumo', sans-serif;
+  color: #fff;
+  border-radius: 5px;
+  padding-bottom: 5px;
+  font-size: 1.3em;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btnMenu button:hover{
+  background-color: #b97f02;
+  color: #d3d3d3;
+  transform: scale(0.95, 0.95);
+}
+
+.btnMenu button:active{
+  transform: scale(1, 1);
 }
 
 /* Rodapé */
@@ -129,7 +190,7 @@ header{
   margin-top: 15px;
   margin-bottom: 15px;
   border-radius: 10px;
-  padding-bottom: 5px;
+  padding-bottom: 42px;
 }
 
 .Rodape button:hover{
