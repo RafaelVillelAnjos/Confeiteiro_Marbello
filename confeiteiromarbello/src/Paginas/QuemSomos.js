@@ -2,17 +2,16 @@ import React from "react";
 import NavbarMenu from "../Componentes/NavBarMenu";
 import Rodape from "../Componentes/Rodape";
 import Container from "react-bootstrap/esm/Container";
-
+import Titulo from "../Componentes/Titulo";
 
 const QuemSomos = () => {
     return(
-        <div>
+        <div class='QuemSomos'>
             <header>
                 <NavbarMenu />
             </header>
-            <h1>Quem Somos</h1>
 
-            
+            <Titulo tituloPagina='Quem Somos'/>
 
             <footer>
                 <Rodape />

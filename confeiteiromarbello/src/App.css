@@ -1,12 +1,18 @@
-.Home{
+.Home, .Cardapio, .QuemSomos, .Contato{
   background-color: #FFF4E0;
+}
+
+/* Componente Título.js */
+.Titulo{
+  background-color: #B17827;
+  padding: 10px 0px 15px 40px;
+  margin-top: 40px;
+  font-family: 'Agbalumo', sans-serif;
+  color: #fff;
+  font-size: 2.4em;
 }
 
 /* Cabeçalho */
-html, .Home{
-  background-color: #FFF4E0;
-}
-
 .logo img{
   width: 100%;
   height: 60px;

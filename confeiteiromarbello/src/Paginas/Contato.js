@@ -1,14 +1,16 @@
 import React from "react";
 import NavbarMenu from "../Componentes/NavBarMenu";
 import Rodape from "../Componentes/Rodape";
+import  Titulo from "../Componentes/Titulo";
 
 const Contato = () => {
     return(
-        <div>
+        <div class='Contato'>
             <header>
                 <NavbarMenu />
             </header>
-            <h1>Contato</h1>
+
+            <Titulo tituloPagina={"Contato"}/>
 
             <footer>
                 <Rodape />

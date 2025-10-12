@@ -1,14 +1,16 @@
 import React from "react";
 import NavbarMenu from "../Componentes/NavBarMenu";
 import Rodape from "../Componentes/Rodape";
+import Titulo from "../Componentes/Titulo";
 
 const Cardapio = () => {
     return(
-        <div>
+        <div class='Cardapio'>
             <header>
                 <NavbarMenu />
             </header>
-            <h1>Cardapio</h1>
+            
+            <Titulo tituloPagina = 'Cardápio'/>
 
             <footer>
                 <Rodape />
