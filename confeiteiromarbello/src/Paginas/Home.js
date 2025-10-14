@@ -74,9 +74,11 @@ const Home = () => {
                 </Row>
 
                 <Row>
-                    <div class='btnMenu'>
-                        <button onClick={IrParaCardapio}>Cardápio</button>
-                    </div>
+                    <Col lg='12' md='12' sm='12'>
+                        <div class='btnMenu'>
+                            <button onClick={IrParaCardapio}>Cardápio</button>
+                        </div>                    
+                    </Col>
                 </Row>
             </Container>
 

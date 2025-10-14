@@ -95,7 +95,7 @@ header{
 .ImagensHome{
   margin-top: 50px;
   text-align: center;
-  margin-bottom: 30px;
+  margin-bottom: 50px;
 } 
 
 .linhaImg1, .linhaImg2{
@@ -104,6 +104,10 @@ header{
   margin: auto;
   margin-bottom: 30px;
   margin-top: 30px;
+}
+
+.linhaImg2{
+  margin-bottom: 50px;
 }
 
 .linhaImg1 img, .linhaImg2 img{
@@ -121,26 +125,27 @@ header{
 .btnMenu{
   width: 100%;
   align-items: center;
+  margin: auto;
 }
 
 .btnMenu button{
-  width: 240px;
-  height: 40px;
+  width: 270px;
+  height: 50px;
   background-color: #FFAF03;
   border: none;
   font-family: 'Agbalumo', sans-serif;
   color: #fff;
   border-radius: 5px;
   padding-bottom: 5px;
-  font-size: 1.3em;
+  font-size: 1.8em;
   letter-spacing: 0.5px;
   cursor: pointer;
   transition: 0.3s;
 }
 
 .btnMenu button:hover{
-  background-color: #b97f02;
-  color: #d3d3d3;
+  background-color: #dd9701;
+  color: #f8f7f7;
   transform: scale(0.95, 0.95);
 }
 
@@ -148,9 +153,88 @@ header{
   transform: scale(1, 1);
 }
 
+/* Página Cardápio */
+/* Página Quem Somos */
+/* Página Contato */
+
+/* Página Login Funcionários */
+.LoginFuncionarios{
+  background-image: url('./Imagens/Fundo-Login&Cadastro.png');
+  height: 100vh;
+}
+
+.ContainerLogin{
+  display: flex;
+  align-items: center; 
+  justify-content: center; 
+  height: 100vh; 
+  box-sizing: border-box;
+  width: fit-content;
+}
+
+.caixaLogin{
+  text-align: center;
+  background-color: #F2CD88;
+  padding: 25px;
+  width: 100vh;
+  border-radius: 30px;
+  box-shadow: #00000070 5px 5px 15px;
+}
+
+.caixaLogin h1{
+  font-family: 'Agbalumo',sans-serif;
+  font-size: 3.2em;
+  color: #000; 
+  text-decoration: underline 3px;
+}
+
+.caixaLogin input{
+  width: 340px;
+  height: 50px;
+  padding: 5px 0px 5px 10px;
+  border: none;
+  border-radius: 10px;
+  font-family: 'poppins', sans-serif;  
+  transition: 0.3s;
+}
+
+.caixaLogin input:focus{
+  outline: none;
+  box-shadow: 0 0 5px #FFAF03;
+  transform: scale(1.05, 1.05);
+}
+
+.caixaLogin button{
+  font-family: 'Agbalumo',sans-serif;
+  color: #fff;
+  font-size: 1.7em;
+  padding-bottom: 10px;
+  width: 250px;
+  height: 50px;
+  margin-top: 20px;
+  border: none;
+  background-color: #FFAF03;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.caixaLogin button:hover{
+  background-color: #dd9701;
+  color: #f8f7f7;
+  transform: scale(0.95, 0.95);
+}
+
+.caixaLogin button:active{
+  transform: scale(1, 1);
+}
+
+/* Página Cadastro Produtos */
+
+
 /* Rodapé */
 .Rodape{
-  background-image: url('../src/Imagens/Fundo-Rodape.png');
+  background-image: url('./Imagens/Fundo-Rodape.png');
   text-align: center;
   padding: 10px;
   padding-bottom: 0px;
