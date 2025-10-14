@@ -2,7 +2,7 @@ import React from "react";
 const CadastroProdutos = () => {
     return(
         <div>
-            <h1>CadastroProdutos</h1>
+            <h1>aaaaaaaaaaaa</h1>
         </div>
     );
 };

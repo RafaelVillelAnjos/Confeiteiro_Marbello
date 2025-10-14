@@ -4,6 +4,11 @@ import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 
 const LogarFuncionario = () => {
+    const senhaLogin = document.getElementById('inputSenha').value;
+    senhaCorreta = 'adm123';
+
+    if(senhaLogin != )
+
 
 }
 
@@ -16,9 +21,9 @@ const LoginFuncionarios = () => {
                         <div class="caixaLogin">
                             <h1>Cadastro de Produtos</h1>
 
-                            <p>aaaaaaaaaaaaaaaaaaa</p>
+                            <p>A tela de <a>Cadastro de Produtos</a> é exclusiva para funcionários. Para acessá-la, digite a senha no campo abaixo</p>
 
-                            <input type="text" placeholder="Senha" id="inputSenha"/>
+                            <input type="password" placeholder="Senha" id="inputSenha"/>
 
                             <br />
 

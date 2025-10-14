@@ -173,10 +173,12 @@ header{
 }
 
 .caixaLogin{
+  margin-left: 50%;
   text-align: center;
   background-color: #F2CD88;
-  padding: 25px;
+  padding: 20px 25px 30px 25px;
   width: 100vh;
+  max-width: 100%;
   border-radius: 30px;
   box-shadow: #00000070 5px 5px 15px;
 }
@@ -186,13 +188,25 @@ header{
   font-size: 3.2em;
   color: #000; 
   text-decoration: underline 3px;
+  margin-bottom: 20px;
+}
+
+.caixaLogin p{
+  font-size: 1.2em;
+  font-family: 'poppins', sans-serif;  
+}
+
+.caixaLogin a{
+  color: #000;
+  text-decoration: underline 2px #000;
 }
 
 .caixaLogin input{
   width: 340px;
   height: 50px;
-  padding: 5px 0px 5px 10px;
+  padding: 5px 5px 5px 10px;
   border: none;
+  background-color: #FFF4E0;
   border-radius: 10px;
   font-family: 'poppins', sans-serif;  
   transition: 0.3s;
@@ -200,7 +214,6 @@ header{
 
 .caixaLogin input:focus{
   outline: none;
-  box-shadow: 0 0 5px #FFAF03;
   transform: scale(1.05, 1.05);
 }
 
